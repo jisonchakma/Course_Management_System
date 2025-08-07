@@ -183,7 +183,7 @@ export default function CoursesPage() {
                 <CardHeader>
                   <div className="flex items-start justify-between">
                     <div className="flex-1">
-                      <CardTitle className="line-clamp-2">{course.title}</CardTitle>
+                      <CardTitle className="line-clamp-2 text-blue-900">{course.title}</CardTitle>
                       <CardDescription className="line-clamp-2 mt-2">
                         {course.description || 'No description available'}
                       </CardDescription>

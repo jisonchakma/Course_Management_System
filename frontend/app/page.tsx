@@ -15,7 +15,7 @@ export default function HomePage() {
       {user ? (
         <div className="space-y-8">
           <div className="text-center">
-            <h1 className="text-4xl font-bold tracking-tight">
+            <h1 className="text-4xl font-bold tracking-tight  ">
               Welcome back, {user.full_name}!
             </h1>
             <p className="text-xl text-muted-foreground mt-2">
@@ -80,12 +80,12 @@ export default function HomePage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/register">
-                <Button size="lg" className="bg-white text-primary hover:bg-gray-100">
+                <Button size="lg" className="bg-black text-primary hover:bg-gray-100">
                   Get Started
                 </Button>
               </Link>
               <Link href="/login">
-                <Button size="lg" variant="outline" className="text-white border-white hover:bg-white/10">
+                <Button size="lg"  className="text-white border-black hover:bg-black/10">
                   Sign In
                 </Button>
               </Link>
